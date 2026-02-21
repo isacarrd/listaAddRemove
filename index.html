@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teste</title>
+  <style>
+    * {
+      margin: 0%;
+      padding: 0%;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    div#caxao {
+      width: 500px;
+      height: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    div#conteudo {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    div#textos {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    div#botoes {
+      flex-direction: row;
+
+      button {
+        width: 50px;
+        height: 50px;
+
+        font-size: 1rem;
+        font-weight: bold;
+        border: none;
+        border-radius: 5px;
+
+        background-color: #8a8ae5;
+        color: #10101c;
+
+        cursor: pointer;
+      }
+
+      button:hover {
+        color: white;
+        background-color: #10101c;
+      }
+    }
+
+    div#lista {
+      background-color: rgb(238, 238, 238);
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      border: 1px solid black;
+      border-radius: 15px;
+      padding: 20px;
+
+      overflow-y: auto;
+      flex-grow: 1;
+
+      visibility: hidden;
+    }
+
+    .item-lista {
+      background-color: white;
+      flex-grow: 1;
+      border: 1px solid black;
+      border-radius: 15px;
+      padding: 30px;
+    }
+
+    div#botoes button:disabled {
+      background-color: #ccc;
+      color: #666;
+      cursor: not-allowed;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="caxao">
+    <div id="conteudo">
+      <div class="textos">
+        <h2>Adicione itens na lista</h2>
+        <p>Válido até <strong>três itens</strong>!</p>
+      </div>
+      <div id="botoes">
+        <button type="button" id="remover"> - </button>
+        <button type="button" id="adicionar"> + </button>
+      </div>
+    </div>
+    <div id="lista">
+
+    </div>
+  </div>
+  <script src="/index.js"></script>
+</body>
+
+</html>
